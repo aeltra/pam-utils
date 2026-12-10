@@ -66,6 +66,10 @@ mawk and the awk of busybox: a minimal system has only busybox.
 * The five files are written next to the ones they replace
   (`.pam-new`) and renamed only when all of them are there and have their
   markers. Keep it that way: no file is edited in place.
+* **No self-attribution.** Agents do not add `Co-Authored-By`,
+  "Generated with" or any other line that names a model, an assistant or
+  its provider, in commit messages, changelogs, comments or anywhere
+  else. The project does not endorse specific models or providers.
 
 ## Compatibility with Debian
 
